@@ -1,18 +1,30 @@
 # Md. Ariful Islam
 
-**Software Engineer (AI/ML)** | Applied AI, Agentic Systems, Backend Engineering
+**Software Engineer** | Backend Engineering, Applied AI, Full-Stack Development
 
-I build production backend systems and LLM agent workflows with Python, Django, FastAPI and LangGraph. Over the last 3 years I have shipped REST APIs, data pipelines and AI features that real users use every day, currently at JatraTech, previously at Mediusware.
+I build production systems end to end: Django and FastAPI backends, LLM agent workflows, and the React and Next.js frontends that sit on top of them. Over the last 3 years I have shipped REST APIs, data pipelines, AI features and client products that real users use every day, currently at JatraTech, previously at Mediusware.
 
-## What I work on
+## Backend engineering
 
-- **LLM agents:** multi-agent workflows with LangChain and LangGraph, tool calling, human-in-the-loop approvals, RAG with pgvector
-- **Backend:** Django and DRF, FastAPI, PostgreSQL, Celery and Redis for background work, third-party API integrations
-- **Data work:** validation rules, email parsing pipelines, reporting APIs, debugging production issues from logs to root cause
+- **Django and DRF:** REST APIs, authentication and permissions, admin and internal systems, reporting APIs with advanced filtering
+- **FastAPI and Python:** async services, third-party API integrations, email parsing pipelines, data validation with Pandas
+- **Data and async work:** PostgreSQL, MySQL, Redis, Celery and Celery Beat, RabbitMQ, background jobs and scheduled pipelines
+- **Production work:** debugging from logs to root cause, idempotency guards, data consistency fixes, Docker and CI/CD
+
+## AI and LLM engineering
+
+- **Agents:** multi-agent workflows with LangChain and LangGraph, tool calling, human-in-the-loop approvals
+- **RAG:** embeddings, pgvector, document retrieval, FAQ and support assistants
+- **Applied AI:** sales assistants, chatbots, structured extraction from emails and documents
+
+## Frontend
+
+- **React and Next.js:** dashboards, portfolio and client interfaces, Tailwind CSS
+- Comfortable taking a feature from database and API through to the screen the user sees
 
 ## Core stack
 
-Python | Django | FastAPI | LangGraph | LangChain | RAG | PostgreSQL | Celery | Redis | Docker
+Python | Django | DRF | FastAPI | PostgreSQL | Celery | Redis | LangGraph | LangChain | RAG | React | Next.js | Docker
 
 ## Background
 
